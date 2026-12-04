@@ -14,7 +14,7 @@
 <p align="center">
   <a href="https://heyaadi.com"><img src="https://img.shields.io/badge/heyaadi.com-0B0E14?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B0E14" alt="Website"/></a>
   <a href="https://x.com/AadiChowdhury7"><img src="https://img.shields.io/badge/X-0B0E14?style=for-the-badge&logo=x&logoColor=white&labelColor=0B0E14" alt="X"/></a>
-  <a href="https://www.linkedin.com/in/aaditya-chowdhury-14a5a921b/"><img src="https://img.shields.io/badge/LinkedIn-0B0E14?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0E14" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/aaditya-chowdhury/"><img src="https://img.shields.io/badge/LinkedIn-0B0E14?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0E14" alt="LinkedIn"/></a>
   <a href="https://calendly.com/aadityaz2077/one-on-one"><img src="https://img.shields.io/badge/Book_a_call-7C5CFF?style=for-the-badge&logo=googlecalendar&logoColor=white&labelColor=7C5CFF" alt="Calendly"/></a>
 </p>
 
